@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luuna Coffee — Coffee, food & little moments</title>
+<meta name="description" content="Luuna Coffee — aromatik qəhvə, imza içkilər, təzə kruassanlar və desertlər. Heydər Əliyev pr. 79/2 · 08:00–02:00.">
+<meta name="theme-color" content="#2E1C14">
+<!-- Concept demo: keep out of search engines until the café approves and the site moves to its own domain -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luuna Coffee — Coffee, food & little moments">
+<meta property="og:description" content="Aromatik qəhvə, imza içkilər, təzə kruassanlar və desertlər. Heydər Əliyev pr. 79/2 · 08:00–02:00">
+<meta property="og:image" content="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23F1E8DA'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%232B1A12'%3EL%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Luuna Coffee",
+ "address":{"@type":"PostalAddress","streetAddress":"Heydər Əliyev pr. 79/2","addressLocality":"Bakı","addressCountry":"AZ"},
+ "telephone":"+994552991099","servesCuisine":["Coffee","Desserts","Sandwiches","Wraps"],"priceRange":"₼",
+ "openingHours":"Mo-Su 08:00-02:00","sameAs":["https://www.instagram.com/luuna.coffee/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <svg class="loader__moon" viewBox="0 0 80 80">
+      <defs><clipPath id="lm"><circle cx="40" cy="40" r="30"/></clipPath></defs>
+      <circle cx="40" cy="40" r="30" class="lit"/>
+      <circle cx="40" cy="40" r="30" class="shade" clip-path="url(#lm)"/>
+    </svg>
+    <div class="loader__word"><span>L</span><span>U</span><span>U</span><span>N</span><span>A</span></div>
+    <div class="loader__count"><span>0</span>%</div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="top">
+  <a href="#top" class="logo" aria-label="Luuna Coffee">
+    <span class="logo__word">L<span class="logo__u">U<svg class="logo__steam" viewBox="0 0 20 26"><path d="M10 25c-6-5 5-8-1-14C5 7 13 4 10 1"/></svg></span>UNA</span>
+    <span class="logo__sub">COFFEE</span>
+  </a>
+  <nav class="nav__links" aria-label="Əsas">
+    <a href="#about" data-i18n="nav.about">Haqqımızda</a>
+    <a href="#menu" data-i18n="nav.menu">Menyu</a>
+    <a href="#space" data-i18n="nav.space">Atmosfer</a>
+    <a href="#visit" data-i18n="nav.visit">Ünvan</a>
+  </nav>
+  <div class="nav__right">
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+      <defs><clipPath id="mc"><circle cx="12" cy="12" r="9"/></clipPath></defs>
+      <circle cx="12" cy="12" r="9" class="moon__lit"/>
+      <circle cx="12" cy="12" r="9" class="moon__shade" clip-path="url(#mc)"/>
+      <circle cx="12" cy="12" r="9" class="moon__ring"/>
+    </svg>
+    <div class="lang" role="group" aria-label="Dil">
+      <button data-lang="az" class="is-active">AZ</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="ru">RU</button>
+    </div>
+    <a href="tel:+994552991099" class="nav__cta" data-i18n="nav.call">Zəng et</a>
+    <button class="burger" aria-label="Menyu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" aria-hidden="true">
+  <nav>
+    <a href="#about" data-i18n="nav.about">Haqqımızda</a>
+    <a href="#menu" data-i18n="nav.menu">Menyu</a>
+    <a href="#space" data-i18n="nav.space">Atmosfer</a>
+    <a href="#visit" data-i18n="nav.visit">Ünvan</a>
+  </nav>
+  <div class="drawer__foot">
+    <span>Heydər Əliyev pr. 79/2</span><span>08:00–02:00</span><a href="tel:+994552991099">+994 55 299 10 99</a>
+  </div>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <!-- To use the café's own reel as hero video: put the .mp4 next to index.html and set data-video="hero.mp4" -->
+  <div class="hero__media" data-video="">
+    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=2400&q=80" alt="Luuna Coffee interyeri" fetchpriority="high">
+  </div>
+  <div class="hero__shade"></div>
+
+  <div class="hero__side" aria-hidden="true">Coffee · Desserts · Food · Sandwiches · Wraps</div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow" data-hero="fade"><span class="dot"></span><span class="js-status">İndi açıqdır</span><span class="sep">·</span><span data-i18n="hero.eyebrow">Heydər Əliyev pr. 79/2</span></p>
+    <h1 class="hero__title">
+      <span class="line"><span data-i18n="hero.l1">Qəhvə, yemək</span></span>
+      <span class="line"><span data-i18n="hero.l2" data-html>və <em>kiçik anlar.</em></span></span>
+    </h1>
+    <div class="hero__bottom">
+      <p class="hero__desc" data-hero="fade" data-i18n="hero.desc">Aromatik qəhvə, ustalıqla hazırlanan içkilər, təzə kruassanlar və iştahaçan desertlər. Gününüzə dad qatan xoş bir fasilə — səhər 08:00-dan gecə 02:00-dək.</p>
+      <div class="hero__ctas" data-hero="fade">
+        <a href="#menu" class="btn btn--light" data-magnetic><span data-i18n="hero.cta1">Menyuya bax</span><i>→</i></a>
+        <a href="#visit" class="btn btn--ghost" data-magnetic><span data-i18n="hero.cta2">Bizi tap</span><i>↓</i></a>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-ind" data-hero="fade"><span data-i18n="hero.scroll">Aşağı sürüşdür</span><b></b></a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Espresso</span><i></i><span>Luuna Raff</span><i></i><span>Matcha</span><i></i><span>Cold Brew</span><i></i><span>Croissants</span><i></i><span>Desserts</span><i></i><span>Wraps</span><i></i><span>Salads</span><i></i>
+    <span>Espresso</span><i></i><span>Luuna Raff</span><i></i><span>Matcha</span><i></i><span>Cold Brew</span><i></i><span>Croissants</span><i></i><span>Desserts</span><i></i><span>Wraps</span><i></i><span>Salads</span><i></i>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal data-i18n="about.eyebrow">01 — Luuna haqqında</p>
+    <p class="about__statement" data-words data-i18n="about.text">Luuna — xoş görüşlər və şirin anlar üçün yaradılmış bir məkandır. Burada hər fincanın öz hekayəsi, hər fasilənin öz dadı var.</p>
+
+    <div class="about__grid">
+      <figure class="about__img about__img--a" data-cursor="Luuna">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" alt="Latte art" loading="lazy" data-speed="-8">
+      </figure>
+      <div class="about__facts">
+        <div class="fact" data-reveal><strong>08:00–02:00</strong><span data-i18n="about.f1">iş saatları</span></div>
+        <div class="fact" data-reveal><strong><span data-count="60">60</span>+</strong><span data-i18n="about.f2">içki menyuda</span></div>
+        <div class="fact" data-reveal><strong class="fact__small">Coffee · Desserts · Food</strong><span data-i18n="about.f3">bir ünvanda</span></div>
+      </div>
+      <figure class="about__img about__img--b" data-cursor="Luuna">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="Fincan qəhvə" loading="lazy" data-speed="10">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIGNATURES ============ -->
+<section class="sig">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal data-i18n="sig.eyebrow">İmza içkilər</p>
+      <h2 class="h2" data-reveal data-i18n="sig.title" data-html>Yalnız <em>Luuna</em>-da</h2>
+    </div>
+    <div class="sig__grid">
+      <article class="card" data-cursor="8.60 ₼">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=900&q=80" alt="Luuna Raff" loading="lazy"></div>
+        <div class="card__row"><h3>Luuna Raff</h3><span>8.60 ₼</span></div>
+        <p data-i18n="sig.d1">Evin imza içkisi: kremli, yumşaq, zərif.</p>
+      </article>
+      <article class="card" data-cursor="9.80 ₼">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=900&q=80" alt="Luuna Matcha" loading="lazy"></div>
+        <div class="card__row"><h3>Luuna Matcha</h3><span>9.80 ₼</span></div>
+        <p data-i18n="sig.d2">Zərif dad və özünəməxsus yaşıl rəng.</p>
+      </article>
+      <article class="card" data-cursor="8.40 ₼">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=80" alt="Luuna Tiramisu Latte" loading="lazy"></div>
+        <div class="card__row"><h3>Tiramisu Latte</h3><span>8.40 ₼</span></div>
+        <p data-i18n="sig.d3">Desert və qəhvə — bir fincanda.</p>
+      </article>
+      <article class="card" data-cursor="8.60 ₼">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="Iced Spanish Latte" loading="lazy"></div>
+        <div class="card__row"><h3>Iced Spanish Latte</h3><span>8.60 ₼</span></div>
+        <p data-i18n="sig.d4">Soyuq, şirin, ipək kimi.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="wrap menu__layout">
+    <aside class="menu__side">
+      <p class="eyebrow" data-reveal data-i18n="menu.eyebrow">02 — Menyu</p>
+      <h2 class="h2" data-reveal data-i18n="menu.title" data-html>Hər zövqə <em>bir fincan</em></h2>
+      <div class="tabs" role="tablist"></div>
+      <p class="menu__note" data-i18n="menu.note">Qiymətlər AZN ilə. S — kiçik, M — orta.</p>
+    </aside>
+    <div class="menu__board">
+      <div class="menu__panel" aria-live="polite"></div>
+      <div class="kitchen" data-reveal>
+        <span class="kitchen__icon">✦</span>
+        <p data-i18n="menu.kitchen">Mətbəxdə: rollar, wraplar, sendviçlər, salatlar, desertlər və təzə kruassanlar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="space" id="space">
+  <div class="space__head wrap">
+    <p class="eyebrow" data-reveal data-i18n="gal.eyebrow">03 — Atmosfer</p>
+    <h2 class="h2" data-reveal data-i18n="gal.title" data-html>Gəlin, <em>bir az qalın.</em></h2>
+  </div>
+  <div class="space__pin">
+    <div class="space__track">
+      <figure class="shot shot--tall" data-cursor="01"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1100&q=80" alt="" loading="lazy"><figcaption><b>01</b><span data-i18n="gal.c1">Səhər espressosu</span></figcaption></figure>
+      <figure class="shot shot--wide" data-cursor="02"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1500&q=80" alt="" loading="lazy"><figcaption><b>02</b><span data-i18n="gal.c2">Söhbət masası</span></figcaption></figure>
+      <figure class="shot" data-cursor="03"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=80" alt="" loading="lazy"><figcaption><b>03</b><span data-i18n="gal.c3">Təzə kruassanlar</span></figcaption></figure>
+      <figure class="shot shot--tall" data-cursor="04"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1100&q=80" alt="" loading="lazy"><figcaption><b>04</b><span data-i18n="gal.c4">Desert vitrini</span></figcaption></figure>
+      <figure class="shot shot--wide" data-cursor="05"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1500&q=80" alt="" loading="lazy"><figcaption><b>05</b><span data-i18n="gal.c5">Ustalıqla dəmlənir</span></figcaption></figure>
+      <figure class="shot" data-cursor="06"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1100&q=80" alt="" loading="lazy"><figcaption><b>06</b><span data-i18n="gal.c6">Gecə 02:00-dək</span></figcaption></figure>
+      <div class="shot shot--end">
+        <p data-i18n="gal.end" data-html>Anlarınızı <em>@luuna.coffee</em> ilə paylaşın</p>
+        <a href="https://www.instagram.com/luuna.coffee/" target="_blank" rel="noopener" class="btn btn--light" data-magnetic><span>Instagram</span><i>↗</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REELS (official Instagram embeds) ============ -->
+<section class="reels" id="reels">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-reveal data-i18n="reels.eyebrow">Instagram-dan</p>
+      <h2 class="h2" data-reveal data-i18n="reels.title" data-html>Luuna, <em>canlı</em></h2>
+    </div>
+    <div class="reels__grid">
+      <div class="reel" data-reveal data-reel="DgKfapGtsdE"><span class="reel__ph">Luuna</span></div>
+      <div class="reel" data-reveal data-reel="Df9ieuCILi1"><span class="reel__ph">Matcha</span></div>
+      <div class="reel" data-reveal data-reel="DgFAK9QMhQj"><span class="reel__ph">Food</span></div>
+    </div>
+    <div class="reels__cta" data-reveal>
+      <a href="https://www.instagram.com/luuna.coffee/" target="_blank" rel="noopener" class="btn btn--line" data-magnetic><span data-i18n="reels.cta">Bizi izləyin — @luuna.coffee</span><i>↗</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="visit">
+  <div class="wrap visit__grid">
+    <div class="visit__info">
+      <p class="eyebrow" data-reveal data-i18n="visit.eyebrow">04 — Ünvan</p>
+      <h2 class="h2" data-reveal data-i18n="visit.title" data-html>Bizi <em>tapın</em></h2>
+      <dl class="visit__list">
+        <div data-reveal><dt data-i18n="visit.addr">Ünvan</dt><dd>Heydər Əliyev pr. 79/2</dd></div>
+        <div data-reveal><dt data-i18n="visit.hours">İş saatları</dt><dd>08:00 — 02:00 <small class="status-pill"><span class="dot"></span><span class="js-status">İndi açıqdır</span></small></dd></div>
+        <div data-reveal><dt data-i18n="visit.contact">Əlaqə</dt><dd><a href="tel:+994552991099">+994 55 299 10 99</a></dd></div>
+        <div data-reveal><dt>Instagram</dt><dd><a href="https://www.instagram.com/luuna.coffee/" target="_blank" rel="noopener">@luuna.coffee</a></dd></div>
+      </dl>
+      <div class="visit__ctas" data-reveal>
+        <a class="btn btn--dark" data-magnetic target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Heyd%C9%99r+%C6%8Fliyev+pr.+79%2F2+Bak%C4%B1"><span data-i18n="visit.dir">Marşrut</span><i>↗</i></a>
+        <a class="btn btn--line" data-magnetic href="tel:+994552991099"><span data-i18n="visit.call">Zəng et</span><i>☏</i></a>
+      </div>
+    </div>
+    <div class="visit__map" data-reveal>
+      <iframe title="Luuna Coffee xəritə" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Heyd%C9%99r%20%C6%8Fliyev%20pr.%2079%2F2%2C%20Bak%C4%B1&z=16&output=embed"></iframe>
+      <span class="visit__pin">Luuna</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <p class="footer__tag">Coffee, food &amp; little moments</p>
+  <div class="footer__word" aria-hidden="true"><span>L</span><span>U</span><span>U</span><span>N</span><span>A</span></div>
+  <div class="footer__row wrap">
+    <span>© <span class="year"></span> Luuna Coffee</span>
+    <span>Heydər Əliyev pr. 79/2 · 08:00–02:00</span>
+    <a href="#top" class="to-top" data-i18n="foot.top">Yuxarı ↑</a>
+  </div>
+  <p class="footer__demo wrap" data-i18n="foot.demo">Konsept dizayn · demo versiya</p>
+</footer>
+
+<!-- mobile quick actions -->
+<nav class="mbar" aria-label="Quick actions">
+  <a href="#menu"><span data-i18n="nav.menu">Menyu</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Heyd%C9%99r+%C6%8Fliyev+pr.+79%2F2+Bak%C4%B1" target="_blank" rel="noopener"><span data-i18n="visit.dir">Marşrut</span></a>
+  <a href="tel:+994552991099" class="mbar__main"><span data-i18n="nav.call">Zəng et</span></a>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
