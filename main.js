@@ -32,7 +32,7 @@
       'visit.eyebrow': '04 — Ünvan', 'visit.title': 'Bizi <em>tapın</em>', 'visit.addr': 'Ünvan', 'visit.hours': 'İş saatları',
       'visit.contact': 'Əlaqə', 'visit.dir': 'Marşrut', 'visit.call': 'Zəng et', 'foot.top': 'Yuxarı ↑', 'cursor.view': 'Bax',
       'status.open': 'İndi açıqdır · 02:00-dək', 'status.closed': 'Bağlıdır · 08:00-da açılır',
-      'reels.eyebrow': 'Instagram-dan', 'reels.title': 'Luuna, <em>canlı</em>', 'reels.cta': 'Bizi izləyin — @luuna.coffee', 'foot.demo': 'Konsept dizayn · demo versiya'
+      'reels.eyebrow': 'Instagram-dan', 'reels.title': 'Luuna, <em>canlı</em>', 'reels.cta': 'Bizi izləyin — @luuna.coffee', 'foot.demo': 'Konsept dizayn · demo versiya', 'foot.credit': '<a href="https://speaklab.me" target="_blank" rel="noopener">SpeakLab</a> tərəfindən hazırlanıb'
     },
     en: {
       'nav.about': 'About', 'nav.menu': 'Menu', 'nav.space': 'Atmosphere', 'nav.visit': 'Visit', 'nav.call': 'Call us',
@@ -58,7 +58,7 @@
       'visit.eyebrow': '04 — Visit', 'visit.title': 'Find <em>us</em>', 'visit.addr': 'Address', 'visit.hours': 'Hours',
       'visit.contact': 'Contact', 'visit.dir': 'Directions', 'visit.call': 'Call us', 'foot.top': 'Back to top ↑', 'cursor.view': 'View',
       'status.open': 'Open now · until 2 AM', 'status.closed': 'Closed · opens at 8 AM',
-      'reels.eyebrow': 'From Instagram', 'reels.title': 'Luuna, <em>live</em>', 'reels.cta': 'Follow us — @luuna.coffee', 'foot.demo': 'Concept design · demo version'
+      'reels.eyebrow': 'From Instagram', 'reels.title': 'Luuna, <em>live</em>', 'reels.cta': 'Follow us — @luuna.coffee', 'foot.demo': 'Concept design · demo version', 'foot.credit': 'Made by <a href="https://speaklab.me" target="_blank" rel="noopener">SpeakLab</a>'
     },
     ru: {
       'nav.about': 'О нас', 'nav.menu': 'Меню', 'nav.space': 'Атмосфера', 'nav.visit': 'Адрес', 'nav.call': 'Позвонить',
@@ -84,7 +84,7 @@
       'visit.eyebrow': '04 — Адрес', 'visit.title': 'Как нас <em>найти</em>', 'visit.addr': 'Адрес', 'visit.hours': 'Часы работы',
       'visit.contact': 'Контакты', 'visit.dir': 'Маршрут', 'visit.call': 'Позвонить', 'foot.top': 'Наверх ↑', 'cursor.view': 'Смотреть',
       'status.open': 'Сейчас открыто · до 02:00', 'status.closed': 'Закрыто · откроемся в 08:00',
-      'reels.eyebrow': 'Из Instagram', 'reels.title': 'Luuna, <em>вживую</em>', 'reels.cta': 'Подписывайтесь — @luuna.coffee', 'foot.demo': 'Концепт-дизайн · демо-версия'
+      'reels.eyebrow': 'Из Instagram', 'reels.title': 'Luuna, <em>вживую</em>', 'reels.cta': 'Подписывайтесь — @luuna.coffee', 'foot.demo': 'Концепт-дизайн · демо-версия', 'foot.credit': 'Сделано <a href="https://speaklab.me" target="_blank" rel="noopener">SpeakLab</a>'
     }
   };
 

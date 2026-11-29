@@ -400,6 +400,9 @@ em { font-style: italic; font-weight: 300; }
 .footer__row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 13px; color: rgba(241,232,218,.6); border-top: 1px solid rgba(241,232,218,.14); padding-top: 24px; }
 .to-top:hover { color: var(--cream); }
 .footer__demo { margin: 18px auto 0; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: rgba(241,232,218,.32); text-align: center; }
+.footer__credit { margin: 10px auto 0; font-size: 12px; letter-spacing: .06em; color: rgba(241,232,218,.55); text-align: center; }
+.footer__credit a { color: var(--cream); border-bottom: 1px solid rgba(241,232,218,.35); transition: border-color .3s; }
+.footer__credit a:hover { border-color: var(--cream); }
 .hero__media video { position: absolute; inset: 0; width: 100%; height: 115%; object-fit: cover; }
 
 /* ---------- responsive ---------- */
